@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+{% load static %} {% block content %}
+<h2 class="mb-4">Galeri Kegiatan</h2>
+
+<div class="row">
+    <div class="col-md-4 mb-4">
+        <div class="card">
+            <img src="{% static 'images/foto1.jpeg' %}" class="card-img-top" alt="Kegiatan 1">
+            <div class="card-body">
+                <p class="card-text">Kegiatan CHANTS</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+        <div class="card">
+            <img src="{% static 'images/foto2.jpeg' %}" class="card-img-top" alt="Kegiatan 2">
+            <div class="card-body">
+                <p class="card-text">Kegiatan Seminar SAHABAT</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+        <div class="card">
+            <img src="{% static 'images/foto3.jpeg' %}" class="card-img-top" alt="Kegiatan 3">
+            <div class="card-body">
+                <p class="card-text">Kegiatan Pasca LDMKM</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
